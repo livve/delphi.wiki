@@ -1,4 +1,4 @@
 ### Available units
 
-- hpHtmlChatWindow
+- [hpHtmlChatWindow](https://github.com/livve/delphi/wiki/hpHtmlChatWindow)
 - hpTypes
