@@ -4,4 +4,5 @@
 - [hpHistoryList](https://github.com/livve/delphi/wiki/hpHistoryList)
 - [hpHtmlChatWindow](https://github.com/livve/delphi/wiki/hpHtmlChatWindow)
 - [hpKickTimer](https://github.com/livve/delphi/wiki/hpKickTimer)
+- [hpLibrary](https://github.com/livve/delphi/wiki/hpLibrary)
 - [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
