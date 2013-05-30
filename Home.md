@@ -5,6 +5,7 @@
 - [hpHtmlChatWindow](https://github.com/livve/delphi/wiki/hpHtmlChatWindow)
 - [hpImageButton](https://github.com/livve/delphi/wiki/hpImageButton)
 - [hpImageSpeedButton](https://github.com/livve/delphi/wiki/hpImageSpeedButton)
+- [hpImageToggleButton](https://github.com/livve/delphi/wiki/hpImageToggleButton)
 - [hpKickTimer](https://github.com/livve/delphi/wiki/hpKickTimer)
 - [hpLibrary](https://github.com/livve/delphi/wiki/hpLibrary)
 - [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
