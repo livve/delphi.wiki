@@ -3,6 +3,7 @@
 - [hpBanTimer](https://github.com/livve/delphi/wiki/hpBanTimer)
 - [hpHistoryList](https://github.com/livve/delphi/wiki/hpHistoryList)
 - [hpHtmlChatWindow](https://github.com/livve/delphi/wiki/hpHtmlChatWindow)
+- [hpImageButton](https://github.com/livve/delphi/wiki/hpImageButton)
 - [hpKickTimer](https://github.com/livve/delphi/wiki/hpKickTimer)
 - [hpLibrary](https://github.com/livve/delphi/wiki/hpLibrary)
 - [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
