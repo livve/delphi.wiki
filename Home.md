@@ -9,4 +9,5 @@
 - [hpInviteList](https://github.com/livve/delphi/wiki/hpInviteList)
 - [hpKickTimer](https://github.com/livve/delphi/wiki/hpKickTimer)
 - [hpLibrary](https://github.com/livve/delphi/wiki/hpLibrary)
+- [hpMemo](https://github.com/livve/delphi/wiki/hpMemo)
 - [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
