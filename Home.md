@@ -1,6 +1,7 @@
 ### Available units
 
 - [hpBanTimer](https://github.com/livve/delphi/wiki/hpBanTimer)
+- [hpChatListBox](https://github.com/livve/delphi/wiki/hpChatListBox)
 - [hpHintWindow](https://github.com/livve/delphi/wiki/hpHintWindow)
 - [hpHistoryList](https://github.com/livve/delphi/wiki/hpHistoryList)
 - [hpHtmlChatWindow](https://github.com/livve/delphi/wiki/hpHtmlChatWindow)
