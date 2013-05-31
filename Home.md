@@ -15,3 +15,7 @@
 - [hpRichEdit](https://github.com/livve/delphi/wiki/hpRichEdit)
 - [hpScaleDraw](https://github.com/livve/delphi/wiki/hpScaleDraw)
 - [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
+
+### Demos
+
+- hpGenericObjectList
