@@ -11,4 +11,5 @@
 - [hpKickTimer](https://github.com/livve/delphi/wiki/hpKickTimer)
 - [hpLibrary](https://github.com/livve/delphi/wiki/hpLibrary)
 - [hpMemo](https://github.com/livve/delphi/wiki/hpMemo)
+- [hpScaleDraw](https://github.com/livve/delphi/wiki/hpScaleDraw)
 - [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
