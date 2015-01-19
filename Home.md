@@ -17,6 +17,7 @@
 
 - [hpHistoryList](https://github.com/livve/delphi/wiki/hpHistoryList)
 - [hpInviteList](https://github.com/livve/delphi/wiki/hpInviteList)
+- [hpPagerPortraitList](https://github.com/livve/delphi/wiki/hpPagerPortraitList)
 - [hpPortraitList](https://github.com/livve/delphi/wiki/hpPortraitList)
 
 ### Timers
