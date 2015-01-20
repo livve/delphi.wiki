@@ -2,16 +2,9 @@ Memo component with additional top and bottom scroll methods and events.
 
 ### Events
 
-- **OnBottom: TNotifyEvent**
-Triggered when the scroll position reaches the bottom position.
-
-- **OnEndScroll: TNotifyEvent**
-
-Triggered when the scrolling is stopped.
-
-- **OnTop: TNotifyEvent**
-
-Triggered when the scroll position reaches the top position.
+- **OnBottom (TNotifyEvent)** Triggered when the scroll position reaches the bottom position.
+- **OnEndScroll (TNotifyEvent)** Triggered when the scrolling is stopped.
+- **OnTop (TNotifyEvent)** Triggered when the scroll position reaches the top position.
 
 ### Methods
 
