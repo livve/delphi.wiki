@@ -1,1 +1,1 @@
-### ThpEmbeddedWbChatWindow
+Chat list component.
