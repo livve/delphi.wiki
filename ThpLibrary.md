@@ -1,3 +1,7 @@
-### RemoveStrings
+Collection of functions.
 
-### ReplaceStrings
+### Events
+
+### Methods
+
+### Properties
