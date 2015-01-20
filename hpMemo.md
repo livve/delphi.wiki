@@ -1,5 +1,3 @@
-## ThpMemo
-
 Memo component with additional top and bottom scroll methods and events.
 
 ### Events
