@@ -2,43 +2,43 @@
 
 ### Buttons
 
-- [hpColorButton](https://github.com/livve/delphi/wiki/hpColorButton)
-- [hpImageButton](https://github.com/livve/delphi/wiki/hpImageButton)
-- [hpImageSpeedButton](https://github.com/livve/delphi/wiki/hpImageSpeedButton)
-- [hpImageToggleButton](https://github.com/livve/delphi/wiki/hpImageToggleButton)
-- [hpWebChatButton](https://github.com/livve/delphi/wiki/hpWebChatButton)
+- [ThpColorButton](https://github.com/livve/delphi/wiki/ThpColorButton)
+- [ThpImageButton](https://github.com/livve/delphi/wiki/ThpImageButton)
+- [ThpImageSpeedButton](https://github.com/livve/delphi/wiki/ThpImageSpeedButton)
+- [ThpImageToggleButton](https://github.com/livve/delphi/wiki/ThpImageToggleButton)
+- [ThpWebChatButton](https://github.com/livve/delphi/wiki/ThpWebChatButton)
 
 ### Helpers
 
-- [hpImageListHelper](https://github.com/livve/delphi/wiki/hpImageListHelper)
-- [hpRegistryHelper](https://github.com/livve/delphi/wiki/hpRegistryHelper)
+- [ThpImageListHelper](https://github.com/livve/delphi/wiki/ThpImageListHelper)
+- [ThpRegistryHelper](https://github.com/livve/delphi/wiki/ThpRegistryHelper)
 
 ### Lists
 
-- [hpHistoryList](https://github.com/livve/delphi/wiki/hpHistoryList)
-- [hpInviteList](https://github.com/livve/delphi/wiki/hpInviteList)
-- [hpPagerPortraitList](https://github.com/livve/delphi/wiki/hpPagerPortraitList)
-- [hpPortraitList](https://github.com/livve/delphi/wiki/hpPortraitList)
+- [ThpHistoryList](https://github.com/livve/delphi/wiki/ThpHistoryList)
+- [ThpInviteList](https://github.com/livve/delphi/wiki/ThpInviteList)
+- [ThpPagerPortraitList](https://github.com/livve/delphi/wiki/ThpPagerPortraitList)
+- [ThpPortraitList](https://github.com/livve/delphi/wiki/ThpPortraitList)
 
 ### Timers
 
-- [hpBanTimer](https://github.com/livve/delphi/wiki/hpBanTimer)
-- [hpDelTimer](https://github.com/livve/delphi/wiki/hpDelTimer)
-- [hpKickTimer](https://github.com/livve/delphi/wiki/hpKickTimer)
+- [ThpBanTimer](https://github.com/livve/delphi/wiki/ThpBanTimer)
+- [ThpDelTimer](https://github.com/livve/delphi/wiki/ThpDelTimer)
+- [ThpKickTimer](https://github.com/livve/delphi/wiki/ThpKickTimer)
 
 ### Other
 
-- [hpChatListBox](https://github.com/livve/delphi/wiki/hpChatListBox)
-- [hpEmbeddedWbChatWindow](https://github.com/livve/delphi/wiki/hpEmbeddedWbChatWindow)
-- [hpHintWindow](https://github.com/livve/delphi/wiki/hpHintWindow)
-- [hpHtmlChatWindow](https://github.com/livve/delphi/wiki/hpHtmlChatWindow)
-- [hpLibrary](https://github.com/livve/delphi/wiki/hpLibrary)
-- [hpMemo](https://github.com/livve/delphi/wiki/hpMemo)
-- [hpRichEdit](https://github.com/livve/delphi/wiki/hpRichEdit)
-- [hpScaleDraw](https://github.com/livve/delphi/wiki/hpScaleDraw)
-- [hpTabStrip](https://github.com/livve/delphi/wiki/hpTabStrip)
-- [hpTypes](https://github.com/livve/delphi/wiki/hpTypes)
+- [ThpChatListBox](https://github.com/livve/delphi/wiki/ThpChatListBox)
+- [ThpEmbeddedWbChatWindow](https://github.com/livve/delphi/wiki/ThpEmbeddedWbChatWindow)
+- [ThpHintWindow](https://github.com/livve/delphi/wiki/ThpHintWindow)
+- [ThpHtmlChatWindow](https://github.com/livve/delphi/wiki/ThpHtmlChatWindow)
+- [ThpLibrary](https://github.com/livve/delphi/wiki/ThpLibrary)
+- [ThpMemo](https://github.com/livve/delphi/wiki/ThpMemo)
+- [ThpRichEdit](https://github.com/livve/delphi/wiki/ThpRichEdit)
+- [ThpScaleDraw](https://github.com/livve/delphi/wiki/ThpScaleDraw)
+- [ThpTabStrip](https://github.com/livve/delphi/wiki/ThpTabStrip)
+- [ThpTypes](https://github.com/livve/delphi/wiki/ThpTypes)
 
 ### Demos
 
-- hpGenericObjectList
+- ThpGenericObjectList
