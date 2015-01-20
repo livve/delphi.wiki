@@ -1,1 +1,1 @@
-### ThpDelTimer
+Timer component.
