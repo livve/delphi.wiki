@@ -1,1 +1,1 @@
-### ThpImageListHelper
+ImageList helper method.
