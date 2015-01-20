@@ -1,4 +1,4 @@
-Memo component with additional top and bottom scroll methods and events.
+Memo component with additional top and bottom scroll events, methods and properties.
 
 ### Events
 
