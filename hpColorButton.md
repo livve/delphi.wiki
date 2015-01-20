@@ -1,1 +1,1 @@
-### ThpColorButton
+Colored button component.
