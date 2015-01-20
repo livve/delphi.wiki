@@ -8,20 +8,10 @@ Memo component with additional top and bottom scroll methods and events.
 
 ### Methods
 
-procedure ToBottom;
-
-Move the scroll position to the bottom.
-
-procedure ToTop;
-
-Move the scroll position to the top.
+- **procedure ToBottom;** Move the scroll position to the bottom.
+- **procedure ToTop;** Move the scroll position to the top.
 
 ### Properties
 
-IsAtBottom: Boolean
-
-Returns true when the scroll position is at the bottom position.
-
-IsAtTop: Boolean
-
-Returns true when the scroll position is at the top position.
+- **IsAtBottom (Boolean)** Returns true when the scroll position is at the bottom position.
+- **IsAtTop (Boolean)** Returns true when the scroll position is at the top position.
