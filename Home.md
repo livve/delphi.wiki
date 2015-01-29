@@ -38,7 +38,3 @@
 - [ThpScaleDraw](https://github.com/livve/delphi/wiki/ThpScaleDraw)
 - [ThpTabStrip](https://github.com/livve/delphi/wiki/ThpTabStrip)
 - [ThpTypes](https://github.com/livve/delphi/wiki/ThpTypes)
-
-### Demos
-
-- ThpGenericObjectList
