@@ -1,4 +1,4 @@
-A graphic control component acting as a button. Takes a glyph representing three states: web selected, web selected with chat notification and chat selected.
+A graphic control component acting as two buttons. Takes a glyph representing three states: web selected, web selected with chat notification and chat selected.
 
 ### Events
 
@@ -7,6 +7,7 @@ No public events.
 ### Methods
 
 - **procedure LoadFromFile(const AFileName: string)** Loads a glyph from a file.
+- **procedure LoadFromJpegFile(const AFileName: string)** Loads a JPEG glyph from a file.
 
 ### Properties
 
