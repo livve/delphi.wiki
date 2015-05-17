@@ -2,7 +2,7 @@ A graphic control component acting as two buttons. Takes a glyph representing th
 
 ### Events
 
-No public events.
+- **OnButtonChanged: TNotifyEvent** Triggered when the button changes state.
 
 ### Methods
 
