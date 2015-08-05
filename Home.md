@@ -19,6 +19,7 @@
 - [ThpInviteList](https://github.com/livve/delphi/wiki/ThpInviteList)
 - [ThpPagerPortraitList](https://github.com/livve/delphi/wiki/ThpPagerPortraitList)
 - [ThpPortraitList](https://github.com/livve/delphi/wiki/ThpPortraitList)
+- [ThpUserCommentList](https://github.com/livve/delphi/wiki/ThpUserCommentList)
 
 ### Timers
 
