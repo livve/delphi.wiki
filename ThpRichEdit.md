@@ -1,9 +1,5 @@
 A RichEdit component to help simplify adding formatted messages to it.
 
-### Events
-
-No public events.
-
 ### Methods
 
 - **procedure AddHeaderTime(const AText: string);**
