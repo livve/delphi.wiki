@@ -1,9 +1,5 @@
 Colored button component with border and optional shadowed text.
 
-### Events
-
-### Methods
-
 ### Properties
 
 - **BackgroundColor: TColor** Button's background color.
