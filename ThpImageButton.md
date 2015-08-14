@@ -1,7 +1,5 @@
 A button with an image and an optional caption, highlighting on mouse-over.
 
-### Events
-
 ### Methods
 
 - **procedure LoadFromFile(const AFileName: string)** Loads a glyph from a file.
