@@ -1,0 +1,1 @@
+Keeps track of invites sent by other users.
