@@ -6,6 +6,7 @@
 - [ThpImageButton](https://github.com/livve/delphi/wiki/ThpImageButton)
 - [ThpImageSpeedButton](https://github.com/livve/delphi/wiki/ThpImageSpeedButton)
 - [ThpImageToggleButton](https://github.com/livve/delphi/wiki/ThpImageToggleButton)
+- [ThpInviteButton](https://github.com/livve/delphi/wiki/ThpInviteButton)
 - [ThpWebChatButton](https://github.com/livve/delphi/wiki/ThpWebChatButton)
 
 ### Helpers
